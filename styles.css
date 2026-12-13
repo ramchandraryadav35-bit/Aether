@@ -178,13 +178,13 @@ body {
 
 .grid-3 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 18px;
 }
 
 .grid-2 {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
   gap: 18px;
 }
 
@@ -270,7 +270,7 @@ select {
 
 .vault-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
   gap: 14px;
 }
 
@@ -383,6 +383,12 @@ select {
     grid-template-columns: 1fr;
   }
   .capture-bar {
+    flex-direction: column;
+  }
+  .workspace {
+    padding: 20px 16px;
+  }
+  .topbar {
     flex-direction: column;
   }
 }
